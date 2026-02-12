@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+election_output.xlsx
+election_results.xlsx
+results/
